@@ -246,9 +246,9 @@
 
         gaming {
             bindings = <
-            &kp TAB    &kp Q  &kp W     &kp E           &kp R        &kp Y          &kp U              &kp I      &kp O    &kp P
-            &kp LSHFT  &kp A  &kp S     &kp D           &kp F        &kp H          &kp J              &kp K      &kp L    &kp SEMICOLON
-&kp ESCAPE  &kp LCTRL  &kp Z  &kp X     &kp C           &kp V        &kp N          &kp M              &kp COMMA  &kp DOT  &kp FSLH       &kp APOS
+            &kp TAB    &kp Q  &kp I     &kp E           &kp R        &kp Y          &kp U              &kp I      &kp O    &kp P
+            &kp LSHFT  &kp A  &kp W     &kp D           &kp F        &kp H          &kp J              &kp K      &kp L    &kp SEMICOLON
+&kp ESCAPE  &kp LCTRL  &kp Z  &kp S     &kp C           &kp V        &kp N          &kp M              &kp COMMA  &kp DOT  &kp FSLH       &kp APOS
                               &kp LALT  &mo GAMING_NUM  &kp SPACE    &lt NAV SPACE  &lt WIN_SYM ENTER  &to 1
             >;
         };
@@ -256,7 +256,7 @@
         gaming_num {
             bindings = <
             &kp GRAVE  &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4    &trans  &trans  &trans  &trans  &trans
-            &kp N5     &kp M         &kp I         &kp J         &kp ENTER       &trans  &trans  &trans  &trans  &trans
+            &kp N5     &kp M         &kp T         &kp J         &kp ENTER       &trans  &trans  &trans  &trans  &trans
 &kp ESCAPE  &kp N6     &kp N7        &kp N8        &kp N9        &kp N0          &trans  &trans  &trans  &trans  &trans  &trans
                                      &trans        &trans        &trans          &trans  &trans  &trans
             >;
