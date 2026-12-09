@@ -195,16 +195,16 @@
            &kp Q           &kp W           &kp E              &kp R              &kp T                 &kp Y          &kp U              &kp I        &kp O            &kp P
            &mt LEFT_GUI A  &mt LEFT_ALT S  &mt LSHIFT D       &mt LCTRL F        &kp G                 &kp H          &mt RCTRL J        &mt RSHFT K  &mt RIGHT_ALT L  &mt RIGHT_GUI SEMICOLON
 &kp GRAVE  &kp Z           &kp X           &kp C              &kp V              &kp B                 &kp N          &kp M              &kp COMMA    &kp DOT          &kp FSLH                 &kp APOS
-                                           &os_acc MAC_SYM 1  &lt HU_ACCENT TAB  &nav_bspc NAV BSPC    &lt NAV SPACE  &lt MAC_SYM ENTER  &mo 8
+                                           &os_acc MAC_SYM 1  &lt HU_ACCENT TAB  &nav_bspc NAV BSPC    &lt NAV SPACE  &lt MAC_SYM ENTER  &os_acc 8 6
             >;
         };
 
         windows {
             bindings = <
-          &kp Q           &kp W           &kp E              &kp R            &kp T                 &kp Y          &kp U              &kp I        &kp O            &kp P
-          &mt LEFT_GUI A  &mt LEFT_ALT S  &mt LSHIFT D       &mt LCTRL F      &kp G                 &kp H          &mt RCTRL J        &mt RSHFT K  &mt RIGHT_ALT L  &mt RIGHT_GUI SEMICOLON
-&kp NUBS  &kp Z           &kp X           &kp C              &kp V            &kp B                 &kp N          &kp M              &kp COMMA    &kp DOT          &kp FSLH                 &kp APOS
-                                          &os_acc WIN_SYM 1  &lt (5) LG(TAB)  &nav_bspc NAV BSPC    &lt NAV SPACE  &lt WIN_SYM ENTER  &mo DEVICE
+          &kp Q           &kp W           &kp E              &kp R            &kp T                 &kp Y          &kp U              &kp I             &kp O            &kp P
+          &mt LEFT_GUI A  &mt LEFT_ALT S  &mt LSHIFT D       &mt LCTRL F      &kp G                 &kp H          &mt RCTRL J        &mt RSHFT K       &mt RIGHT_ALT L  &mt RIGHT_GUI SEMICOLON
+&kp NUBS  &kp Z           &kp X           &kp C              &kp V            &kp B                 &kp N          &kp M              &kp COMMA         &kp DOT          &kp FSLH                 &kp APOS
+                                          &os_acc WIN_SYM 1  &lt (5) LG(TAB)  &nav_bspc NAV BSPC    &lt NAV SPACE  &lt WIN_SYM ENTER  &os_acc DEVICE 6
             >;
         };
 
